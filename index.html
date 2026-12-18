@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SMART ATM</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+       
+        body {
+            font-family: Arial, sans-serif;
+            background: #d8e2ef;
+            padding: 30px;
+        }
+        .atm {
+            width: 100%;
+            max-width: 1100px;
+            margin: auto;
+            background: #ffffff;
+            border: 5px solid #071a35;
+            border-radius: 18px;
+            padding: 20px;
+            box-shadow: 0 10px 25px #777;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #071a35;
+            color: white;
+            padding: 18px 25px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+        .online {
+            color: #55e878;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .main {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr 1fr;
+            gap: 20px;
+        }
+        .box {
+            border-radius: 12px;
+            text-align: center;
+        }
+        .welcome {
+            min-height: 430px;
+            background: #071a35;
+            border: 4px solid #020d1d;
+            color: white;
+            padding: 20px;
+        }
+        .welcome h2 {
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+        .atm-logo {
+            width: 100px;
+            height: 70px;
+            margin: 45px auto 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #164d80;
+            border: 3px solid white;
+            border-radius: 10px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .welcome p {
+            margin: 18px 0;
+            font-weight: bold;
+        }
+        .welcome h3 {
+            color: #55e878;
+            font-size: 22px;
+            margin: 15px 0;
+        }
+        .center {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .machine {
+            min-height: 130px;
+            background: #edf5fc;
+            border: 3px solid #071a35;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+        }
+        .machine h2 {
+            color: #071a35;
+            margin-bottom: 12px;
+        }
+        .slot {
+            width: 80%;
+            height: 28px;
+            margin: 10px auto;
+            background: #9aadc1;
+            border: 3px solid #071a35;
+            border-radius: 20px;
+        }
+        .machine p {
+            color: #071a35;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+        .keypad {
+            min-height: 430px;
+            background: #edf5fc;
+            border: 3px solid #071a35;
+            padding: 20px;
+        }
+        .keypad h2 {
+            color: #071a35;
+            line-height: 1.4;
+            margin-bottom: 25px;
+        }
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+        button {
+            height: 55px;
+            border: 2px solid #071a35;
+            border-radius: 8px;
+            background: white;
+            color: #071a35;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        button:hover {
+            background: #164d80;
+            color: white;
+            transform: scale(1.05);
+        }
+        .cancel {
+            background: #ffdddd;
+            color: #c00000;
+        }
+        .enter {
+            background: #d8f8df;
+            color: #087522;
+        }
+        .footer {
+            text-align: center;
+            color: #071a35;
+            font-weight: bold;
+            border-top: 3px solid #071a35;
+            margin-top: 25px;
+            padding-top: 15px;
+            line-height: 1.8;
+        }
+         @media (max-width:800px) { 
+            body {
+                padding: 15px;
+            }
+
+            .main {
+                grid-template-columns: 1fr;
+            }
+
+            .header {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+
+            .welcome,
+            .keypad {
+                min-height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="atm">
+
+        <!-- Header -->
+        <div class="header">
+
+            <h1>SMART ATM</h1>
+
+            <div class="online">
+                ● ATM ONLINE
+            </div>
+
+        </div>
+
+
+        <!-- Main Content -->
+        <div class="main">
+
+
+            <!-- Welcome ATM -->
+            <div class="welcome box">
+
+                <h2>WELCOME ATM-01</h2>
+
+                <div class="atm-logo">
+                    ATM
+                </div>
+
+                <p>WELCOME TO</p>
+
+                <h3>SMART ATM</h3>
+
+                <p>INSERT YOUR CARD</p>
+
+            </div>
+
+
+            <!-- Card Cash Receipt -->
+            <div class="center">
+
+
+                <!-- Card -->
+                <div class="machine">
+
+                    <h2>CARD</h2>
+
+                    <div class="slot"></div>
+
+                    <p>INSERT CARD</p>
+
+                </div>
+
+
+                <!-- Cash -->
+                <div class="machine">
+
+                    <h2>CASH</h2>
+
+                    <div class="slot"></div>
+
+                    <p>CASH DISPENSER</p>
+
+                </div>
+
+
+                <!-- Receipt -->
+                <div class="machine">
+
+                    <h2>RECEIPT</h2>
+
+                    <div class="slot"></div>
+
+                    <p>RECEIPT</p>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- Selection Keypad -->
+            <div class="keypad box">
+
+                <h2>
+                    ENTER YOUR<br>
+                    SELECTION
+                </h2>
+
+
+                <div class="display">0</div>
+                <div class="buttons">
+
+                    <button onclick="presskey('1')">1</button>
+                    <button onclick="presskey('2')">2</button>      
+                    <button onclick="presskey('3')">3</button>
+
+                    <button onclick="presskey('4')">4</button>
+                    <button onclick="presskey('5')">5</button>
+                    <button onclick="presskey('6')">6</button>
+
+                    <button onclick="presskey('7')">7</button>
+                    <button onclick="presskey('8')">8</button>
+                    <button onclick="presskey('9')">9</button>
+
+                    <button class="cancel" onclick="cancelButton()">CAN</button>
+                    <button onclick="presskey('0')">0</button>
+                    <button class="enter" onclick="enterButton()">ENT</button>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- Footer -->
+        <div class="footer">
+
+            SECURE TRANSACTION POWER
+
+            <br>
+
+            SMART ATM • 2026
+
+        </div>
+
+
+    </div>
+    <script>
+        let display = document.getElementById("display");
+        function presskey(number){
+            if(display.innerHTML==="0"){
+                display.innerText = number;
+
+            }
+            else{
+                display.innerText +=number;
+            }
+        }
+        function cancelButton(){
+            display.innerText = "0";
+
+            alert("Transaction Cancelled");
+        }
+
+        function enterButton(){
+
+
+            alert("Transaction Confirmed : " + display.innerText);
+
+        }
+    </script>
+</body>
+</html>
